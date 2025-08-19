@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - MILED Yassine </title>
+    <link rel="stylesheet" href="portfolio.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- Particules  -->
+    <div class="particles" id="particles"></div>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <a href="#accueil" class="logo">Mon Portfolio</a>
+            <ul class="nav-links">
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#profil">Profil</a></li>
+                <li><a href="#etudes">Études</a></li>
+                <li><a href="#projets">Mes Projets</a></li>
+                <li><a href="#competences">Compétences</a></li>
+                <li><a href="#contact">Me Contacter</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container">
+        <!-- Section Accueil -->
+        <section id="accueil" class="hero">
+            <h1>Yassine MILED</h1>
+            <p>Développeur Full Stack • En recherche d'alternance</p>
+            <a href="#projets" class="cta-button">Découvrir mes projets</a>
+        </section>
+<section id="profil">
+    <div style="width: 100%;">
+        <div class="section-header">
+            <h2>Mon Profil</h2>
+        </div>
+        <div class="card-grid">
+            <div class="card fade-in">
+                <h3>🙋‍♂️ A propos de moi</h3>
+                <p>Je suis un jeune développeur de 21 ans, passionné par le développement informatique, les jeux vidéo et le sport, en particulier la course à pied. Jovial, souriant et compétitif, j’aime relever des défis et donner le meilleur de moi-même.
+                
+                </p>
+            
+            </div>
+
+            <div class="card fade-in">
+                <h3>🎯 Recherche d'Alternance</h3>
+                <p>Je suis actuellement à la recherche d’une alternance en informatique pour l’année 2025/2026, disponible à Paris (Île-de-France) ou à Montpellier.
+Mon rythme est de 2 semaines en école et 3 semaines en entreprise, avec une préférence pour le back-end mais ouvert à toute opportunité ! </p>
+            </div>
+            <div class="card fade-in">
+                <h3>👨‍💻 Développeur Full Stack</h3>
+                <p>J’ai développé des applications web en utilisant des technologies modernes telles que React, Next.js, TypeScript, Tailwind CSS, MongoDB, MySQL, Prisma et Mongoose.</p>
+            </div>
+</section>
+        <!-- Section Études -->
+        <section id="etudes">
+            <div style="width: 100%;">
+                <div class="section-header">
+                    <h2>Mon Parcours</h2>
+                    <p>Formation et expériences professionnelles</p>
+                </div>
+                <div class="card-grid">
+                    <div class="card fade-in">
+                        <h3>🎓 Licence Générale en Informatique</h3>
+                        <p><strong>2025-2026</strong><br>
+                            Lycée Le Rebours - Options Réseaux & Cybersécurité ou Développement & Intelligence
+                            Artificielle. Formation avancée en programmation et technologies émergentes.</p>
+                    </div>
+                    <div class="card fade-in">
+                        <h3>🏫 BTS SIO option SLAM</h3>
+                        <p><strong>2023-2025</strong><br>
+                            Lycée Public Turgot - Solutions Logicielles et Applications Métiers. Spécialisation en
+                            développement d'applications et gestion de projets informatiques.</p>
+                    </div>
+                    <div class="card fade-in">
+                        <h3>🏢 Bac Technologique</h3>
+                        <p><strong>2021-2022</strong><br>
+                            Cité Scolaire André Chamson - Formation technologique qui m'a orienté vers les métiers de
+                            l'informatique et du numérique.</p>
+                    </div>
+                </div>
+                <div style="margin-top: 3rem;">
+                    <div class="section-header">
+                        <h2>Expériences Professionnelles</h2>
+                        <p>Stages et projets concrets</p>
+                    </div>
+                    <div class="card-grid">
+                        <div class="card fade-in">
+                            <h3>💼 Développeur Full Stack - FreeJobs</h3>
+                            <p><strong>02/12/2024 - 26/01/2025</strong><br>
+                                Développement d'applications avec Next.js, TypeScript, Tailwind CSS et MongoDB. Création
+                                d'API CRM, middleware anti-spam et newsletter. Méthode agile avec Daily Meeting, Jira et
+                                GitHub.</p>
+                        </div>
+                        <div class="card fade-in">
+                            <h3>📊 Data Scientist - CEFISI</h3>
+                            <p><strong>13/05/2024 - 05/07/2024</strong><br>
+                                API MediaPipe Holistic en JavaScript pour détection de mouvement, export CSV et analyse
+                                vidéos. Intelligence artificielle avec Dataiku, Machine Learning, arbres de probabilité
+                                et classification automatique.</p>
+                        </div>
+                    
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Projets -->
+        <section id="projets">
+            <div style="width: 100%;">
+                <div class="section-header">
+                    <h2>Mes Projets</h2>
+                    <p>Créations qui démontrent mes compétences</p>
+                </div>
+                <div class="card-grid">
+                    <div class="project-card fade-in" onclick="openModal('freejobsModal')" style="cursor: pointer;">
+                        <div class="project-image">🚀</div>
+                        <div class="project-content">
+                            <h3>Application CRM - FreeJobs</h3>
+                            <p>Développement d'une application CRM complète avec API, middleware anti-spam et système de
+                                newsletter. Méthode agile avec Daily Meeting.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">Next.js</span>
+                                <span class="tech-tag">TypeScript</span>
+                                <span class="tech-tag">MongoDB</span>
+                                <span class="tech-tag">Tailwind CSS</span>
+                            </div>
+                            <p style="margin-top: 1rem; font-size: 0.9rem; opacity: 0.8;">📋 Cliquez pour voir les
+                                détails</p>
+                        </div>
+                    </div>
+                    <div class="project-card fade-in" onclick="openModal('dataikuModal')" style="cursor: pointer;">
+                        <div class="project-image">🤖</div>
+                        <div class="project-content">
+                            <h3>Data Science - CEFISI</h3>
+                            <p>API MediaPipe Holistic pour détection de mouvement, analyse vidéos et export CSV.
+                                Intelligence artificielle avec Machine Learning et Dataiku.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">JavaScript</span>
+                                <span class="tech-tag">Dataiku</span>
+                                <span class="tech-tag">SQL</span>
+                                <span class="tech-tag">MediaPipe</span>
+                            </div>
+                            <p style="margin-top: 1rem; font-size: 0.9rem; opacity: 0.8;">📋 Cliquez pour voir les
+                                détails</p>
+                        </div>
+                    </div>
+
+                    <div class="project-card fade-in" onclick="openModal('stadiaGameModal')" style="cursor: pointer;">
+                        <div class="project-image">🎮</div>
+                        <div class="project-content">
+                            <h3>Site de Jeux Vidéo - Architecture MVC</h3>
+                            <p>E-commerce de jeux vidéo développé en PHP avec architecture MVC, base de données MySQL et
+                                système de commandes complet. Projet réalisé dans le cadre de l'examen BTS.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">PHP</span>
+                                <span class="tech-tag">MVC</span>
+                                <span class="tech-tag">PDO</span>
+                                <span class="tech-tag">MySQL</span>
+                            </div>
+                            <p style="margin-top: 1rem; font-size: 0.9rem; opacity: 0.8;">📋 Cliquez pour voir les
+                                détails</p>
+                        </div>
+                    </div>
+                    <div class="project-card fade-in" onclick="openModal('jewelryModal')" style="cursor: pointer;">
+                        <div class="project-image">💎</div>
+                        <div class="project-content">
+                            <h3>Site de Bijoux Dalouaa - React</h3>
+                            <p>Boutique en ligne de bijoux développée en React avec système de commandes et interface
+                                moderne. Projet d'examen BTS démontrant la maîtrise du front-end moderne.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">React</span>
+                                <span class="tech-tag">JavaScript</span>
+                                <span class="tech-tag">CSS3</span>
+                                <span class="tech-tag">E-commerce</span>
+                            </div>
+                            <p style="margin-top: 1rem; font-size: 0.9rem; opacity: 0.8;">📋 Cliquez pour voir les
+                                détails</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+    </div>
+    </div>
+    </section>
+
+    <!-- Section Compétences -->
+    <section id="competences">
+
+        <div style="width: 100%;">
+            <div class="section-header">
+                <h2>Mes Compétences</h2>
+                <p>Technologies que je maîtrise</p>
+            </div>
+            <div class="card-grid">
+                <div class="card fade-in">
+                    <h3>🎨 Front-end</h3>
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <span>React / Next.js</span>
+                        </div>
+
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <span>JavaScript / TypeScript</span>
+                        </div>
+
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <span>HTML / CSS</span>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="card fade-in">
+                    <h3>⚙️ Back-end</h3>
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <span>PHP</span>
+
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-name">
+                                <span>Java / Python</span>
+                            </div>
+
+                            <div class="skill-item">
+                                <div class="skill-name">
+                                    <span>MongoDB / MySQL</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="card fade-in">
+                    <h3>🛠️ Outils & Data</h3>
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <span>GitHub / Git</span>
+
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-name">
+                                <span>Dataiku / SQL</span>
+
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-name">
+                                    <span>AWS / VirtualBox</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+    </section>
+    <section id="contact">
+         <div style="width: 100%;">
+            <div class="section-header">
+        <div class="card fade-in">
+            <h3>📧 Me Contacter</h3>
+            <p>Si vous avez des questions ou des besoins, n'hésitez pas à me contacter.</p>
+   <div style="margin: 2rem 0; text-align: center;">
+                <a href="CV_YassineMiled.pdf" download="CV_Yassine_MILED.pdf" class="cv-download-btn">
+                    <i class="fa-solid fa-download"></i>
+                    Télécharger mon CV
+                </a>
+            </div>
+
+<div class="social-icons">
+  <a href="https://www.linkedin.com/in/yassine-miled-1136852a3/" target="_blank">
+    <i class="fa-brands fa-linkedin fa-2x" style="color:#0A66C2;"></i>
+  </a>
+
+  <a href="mailto:yassinemiled34190@gmail.com" target="_blank">
+    <i class="fa-solid fa-envelope fa-2x" style="color:#D14836;"></i>
+  </a>
+
+   <a href="https://github.com/YassineMiled" target="_blank">
+            <i class="fa-brands fa-github fa-2x" style="color:#181717;"></i>
+        </a>
+
+</section>
+
+    <!-- Modal StadiaGame -->
+    <div id="stadiaGameModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('stadiaGameModal')">&times;</span>
+            <h2>🎮 Site de Jeux Vidéo - StadiaGame</h2>
+
+            <div class="certification-badge">
+                🏆 Projet d'Examen BTS SIO - 2024
+            </div>
+
+            <h3>🎯 Présentation du projet :</h3>
+            <div class="mission-item">
+                <p>StadiaGame est un site e-commerce spécialisé dans la vente de jeux vidéo, développé avec une
+                    architecture MVC en PHP. Le projet propose une expérience utilisateur complète avec système de
+                    gestion des utilisateurs, catalogue de jeux et processus de commande intégré.</p>
+            </div>
+
+            <h3>⚙️ Architecture et fonctionnalités :</h3>
+
+            <div class="mission-item">
+                <h4>🏗️ Architecture MVC (Modèle-Vue-Contrôleur)</h4>
+                <p>Mise en place d'une architecture MVC robuste en PHP natif pour une séparation claire des
+                    responsabilités et une maintenance facilitée du code.</p>
+            </div>
+
+            <div class="mission-item">
+                <h4>🗄️ Base de données MySQL</h4>
+                <p>Conception et implémentation d'une base de données relationnelle avec gestion des utilisateurs,
+                    produits, commandes et relations entre entités. Utilisation de PDO pour la sécurité.</p>
+            </div>
+
+            <div class="mission-item">
+                <h4>🛒 Système de commandes</h4>
+                <p>Développement d'un panier d'achat fonctionnel avec gestion des sessions, calcul automatique des
+                    totaux et processus de validation des commandes.</p>
+            </div>
+
+            <div class="mission-item">
+                <h4>👤 Gestion des utilisateurs</h4>
+                <p>Système complet d'authentification avec inscription, connexion sécurisée, gestion des profils et
+                    historique des commandes.</p>
+            </div>
+
+            <h3>🛠️ Technologies utilisées :</h3>
+            <div class="project-tech" style="margin: 1rem 0;">
+                <span class="tech-tag">PHP</span>
+                <span class="tech-tag">MySQL</span>
+                <span class="tech-tag">PDO</span>
+                <span class="tech-tag">Architecture MVC</span>
+                <span class="tech-tag">HTML5</span>
+                <span class="tech-tag">CSS3</span>
+                <span class="tech-tag">JavaScript</span>
+            </div>
+
+            <h3>✨ Fonctionnalités développées :</h3>
+            <ul style="margin: 1rem 0; padding-left: 2rem;">
+                <li>✅ Catalogue de jeux avec filtres et recherche</li>
+                <li>✅ Système d'authentification sécurisé</li>
+                <li>✅ Panier d'achat dynamique</li>
+                <li>✅ Gestion des commandes et factures</li>
+                <li>✅ Interface d'administration</li>
+                <li>✅ Responsive design</li>
+                <li>✅ Sécurisation contre les injections SQL</li>
+            </ul>
+
+            <h6><a href="https://github.com/YassineMiled/StadiaGame"> GitHub du projet : StadiaGame</a></h6>
+
+            <div
+                style="margin-top: 2rem; padding: 1rem; background: rgba(255, 107, 107, 0.1); border-radius: 10px; border-left: 4px solid #ff6b6b;">
+                <p><strong>💡 Compétences acquises :</strong> Ce projet d'examen m'a permis de maîtriser l'architecture
+                    MVC en PHP, la conception de bases de données relationnelles et le développement d'applications web
+                    complètes. Une excellente préparation aux projets professionnels en entreprise.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Bijoux Dalouaa -->
+    <div id="jewelryModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('jewelryModal')">&times;</span>
+            <h2>💎 Site de Bijoux - Dalouaa</h2>
+
+            <div class="certification-badge">
+                🏆 Projet d'Examen BTS SIO - 2024
+            </div>
+
+            <h3>✨ Présentation du projet :</h3>
+            <div class="mission-item">
+                <p>Dalouaa est une boutique en ligne de bijoux élégante développée en React, offrant une expérience
+                    utilisateur moderne et intuitive. Le projet met l'accent sur le design esthétique et l'expérience
+                    client pour refléter le prestige des produits proposés.</p>
+            </div>
+
+            <h3>🎨 Fonctionnalités et design :</h3>
+
+            <div class="mission-item">
+                <h4>⚛️ Interface React moderne</h4>
+                <p>Développement d'une interface utilisateur réactive avec React, offrant une navigation fluide et des
+                    interactions dynamiques pour une expérience premium.</p>
+            </div>
+
+            <div class="mission-item">
+                <h4>🛍️ Catalogue de bijoux</h4>
+                <p>Présentation élégante des collections avec galeries d'images haute qualité, descriptions détaillées
+                    et filtres par catégories (bagues, colliers, bracelets, etc.).</p>
+            </div>
+
+            <div class="mission-item">
+                <h4>🛒 Système de commandes</h4>
+                <p>Intégration d'un panier d'achat sophistiqué avec gestion des variantes (tailles, matériaux), calcul
+                    automatique et processus de commande simplifié.</p>
+            </div>
+
+            <div class="mission-item">
+                <h4>📱 Design responsive</h4>
+                <p>Interface parfaitement adaptée à tous les appareils (mobile, tablette, desktop) avec une attention
+                    particulière portée à l'esthétique sur mobile.</p>
+            </div>
+
+            <h3>🛠️ Technologies utilisées :</h3>
+            <div class="project-tech" style="margin: 1rem 0;">
+                <span class="tech-tag">React</span>
+                <span class="tech-tag">JavaScript ES6+</span>
+                <span class="tech-tag">CSS3</span>
+                <span class="tech-tag">Responsive Design</span>
+                <span class="tech-tag">E-commerce</span>
+                <span class="tech-tag">UI/UX</span>
+            </div>
+
+            <h3>💍 Spécificités du projet :</h3>
+            <ul style="margin: 1rem 0; padding-left: 2rem;">
+                <li>✅ Design luxueux adapté au secteur bijouterie</li>
+                <li>✅ Galeries d'images interactives</li>
+                <li>✅ Système de wishlist</li>
+                <li>✅ Filtres avancés par prix, matériau, style</li>
+                <li>✅ Zoom sur les produits</li>
+                <li>✅ Animation et transitions fluides</li>
+                <li>✅ Optimisation des performances</li>
+            </ul>
+            <h6><a href="https://github.com/YassineMiled/EpreuveE6"> GitHub du projet : Dalouaa</a></h6>
+            <div
+                style="margin-top: 2rem; padding: 1rem; background: rgba(255, 107, 107, 0.1); border-radius: 10px; border-left: 4px solid #ff6b6b;">
+                <p><strong>💡 Valeur ajoutée :</strong> Ce projet démontre ma capacité à créer des interfaces front-end
+                    modernes et esthétiques avec React, en tenant compte des spécificités sectorielles. Une excellente
+                    maîtrise du développement d'applications e-commerce centrées sur l'expérience utilisateur.</p>
+            </div>
+        </div>
+    </div>
+    <!-- Modal FreeJobs -->
+    <div id="freejobsModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('freejobsModal')">&times;</span>
+            <h2>🚀 Projet Full Stack - FreeJobs</h2>
+
+            <div class="certification-badge">
+                💼 Stage BTS SIO - 02/12/2024 au 26/01/2025
+            </div>
+
+            <h3>🏢 À propos de FreeJobs :</h3>
+            <div class="mission-item">
+                <p>FreeJobs est une plateforme qui facilite la recherche d'emploi et le recrutement. Elle permet aux
+                    candidats de postuler directement aux offres grâce à des formulaires simples, sans avoir besoin de
+                    créer un compte. Les recruteurs peuvent aussi publier facilement des offres d'emploi pour toucher un
+                    large public.</p>
+            </div>
+
+            <h3>📋 Missions réalisées par sprints :</h3>
+
+            <div class="mission-item">
+                <h4>📊 Sprint 1 (1 semaine) - Création d'un modèle</h4>
+                <p>Création d'un modèle Application (candidature). Le modèle récupère les
+                    l'identifiants du Candidat et du Job pour permettre la création de nouvelles candidatures et
+                    structurer efficacement les données.</p>
+            </div>
+
+            <div class="mission-item">
+                <h4>🔗 Sprint 2 (2 semaines) - Connexion API CRM</h4>
+                <p>Intégration d'une connexion avec l'API CRM avec deux objectifs : récupérer automatiquement la liste
+                    des communautés disponibles et ajouter automatiquement les nouveaux candidats dans le CRM lors de la
+                    création d'une candidature.</p>
+            </div>
+
+            <div class="mission-item">
+                <h4>🛡️ Sprint 3 - Système anti-spam</h4>
+                <p>Implémentation d'un système de blocage des IPs/machines indésirables avec création d'un modèle
+                    BlockedList, ajout d'un middleware de vérification et mécanisme de déblocage manuel pour renforcer
+                    la sécurité.</p>
+            </div>
+
+            <div class="mission-item">
+                <h4>📧 Sprint 4 - Newsletter</h4>
+                <p>Développement d'une fonctionnalité newsletter permettant aux utilisateurs de s'abonner, avec tâche
+                    planifiée pour envoyer des notifications hebdomadaires sur les nouvelles offres d'emploi et option
+                    de désabonnement.</p>
+            </div>
+
+            <h3>🛠️ Technologies et méthodes :</h3>
+            <div class="project-tech" style="margin: 1rem 0;">
+                <span class="tech-tag">Next.js</span>
+                <span class="tech-tag">TypeScript</span>
+                <span class="tech-tag">MongoDB</span>
+                <span class="tech-tag">Tailwind CSS</span>
+                <span class="tech-tag">Jira</span>
+                <span class="tech-tag">GitHub</span>
+                <span class="tech-tag">Méthode Agile</span>
+            </div>
+
+            <h3>👥 Organisation de l'équipe :</h3>
+            <ul style="margin: 1rem 0; padding-left: 2rem;">
+                <li>✅ <strong>Encadrement :</strong>Sous la direction d'un chef de projet</li>
+                <li>✅ <strong>Méthode Agile :</strong> Organisation en sprints avec durée définie</li>
+                <li>✅ <strong>Gestion des tâches :</strong> Utilisation de Jira pour l'attribution des tickets</li>
+                <li>✅ <strong>Daily meetings :</strong> Réunions quotidiennes pour le suivi et déblocage</li>
+                <li>✅ <strong>Démonstrations :</strong> Présentation des résultats à la fin de chaque sprint</li>
+            </ul>
+
+            <div
+                style="margin-top: 2rem; padding: 1rem; background: rgba(255, 107, 107, 0.1); border-radius: 10px; border-left: 4px solid #ff6b6b;">
+                <p><strong>💡 Bilan du stage :</strong> Ce stage m'a permis de renforcer mes compétences en
+                    développement web moderne avec Next.js, d'apprendre l'importance du travail d'équipe et de maîtriser
+                    les outils de gestion de projet (Jira) et de versioning (GitHub). J'ai développé des compétences
+                    techniques et organisationnelles précieuses pour mes futurs projets.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Dataiku -->
+    <div id="dataikuModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('dataikuModal')">&times;</span>
+            <h2>🤖 Projet Data Science - CEFISI</h2>
+
+            <div class="certification-badge">
+                🏆 Dataiku Core Designer Certificate - 28 Mai 2024
+            </div>
+
+            <h3>📋 Missions réalisées :</h3>
+
+            <div class="mission-item">
+                <h4>🎥 Développement API MediaPipe Holistic</h4>
+                <p>Création d'une API JavaScript utilisant MediaPipe pour la détection de mouvements corporels en temps
+                    réel. Analyse précise des gestes et poses humaines dans les vidéos.</p>
+            </div>
+
+            <div class="mission-item">
+                <h4>📊 Export et traitement de données</h4>
+                <p>Mise en place d'un système d'export CSV pour l'analyse des données de mouvement. Traitement de plus
+                    de 1660 colonnes de données avec optimisation des performances.</p>
+            </div>
+
+            <div class="mission-item">
+                <h4>🧠 Intelligence Artificielle avec Dataiku</h4>
+                <p>Utilisation de Dataiku pour le Machine Learning, création d'arbres de probabilité et mise en place de
+                    systèmes de classification automatique. Formation complète sur la plateforme.</p>
+            </div>
+
+            <div class="mission-item">
+                <h4>🗄️ Gestion de bases de données</h4>
+                <p>Manipulation de grandes bases de données avec SQL, optimisation des requêtes et création de
+                    visualisations graphiques pour l'analyse des résultats.</p>
+            </div>
+
+            <h3>🛠️ Technologies utilisées :</h3>
+            <div class="project-tech" style="margin: 1rem 0;">
+                <span class="tech-tag">JavaScript</span>
+                <span class="tech-tag">MediaPipe Holistic</span>
+                <span class="tech-tag">Dataiku DSS</span>
+                <span class="tech-tag">SQL</span>
+                <span class="tech-tag">Machine Learning</span>
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">Data Visualization</span>
+            </div>
+
+            <h3>🎯 Résultats obtenus :</h3>
+            <ul style="margin: 1rem 0; padding-left: 2rem;">
+                <li>✅ Certification Dataiku Core Designer obtenue</li>
+                <li>✅ API fonctionnelle de détection de mouvement</li>
+                <li>✅ Système d'export CSV optimisé</li>
+                <li>✅ Modèles de Machine Learning opérationnels</li>
+                <li>✅ Analyse de données complexes (+1660 colonnes)</li>
+            </ul>
+
+            <div
+                style="margin-top: 2rem; padding: 1rem; background: rgba(255, 107, 107, 0.1); border-radius: 10px; border-left: 4px solid #ff6b6b;">
+                <p><strong>💡 Impact du projet :</strong> Ce stage m'a permis d'acquérir une expertise solide en Data
+                    Science et Intelligence Artificielle, validée par une certification officielle Dataiku. J'ai
+                    développé des compétences pratiques en analyse de données massives et en création d'APIs
+                    performantes.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+
+</html>
